@@ -40,3 +40,5 @@ npm.cmd run dev
 ```
 
 Погодные данные: [Open-Meteo API](https://open-meteo.com/en/docs) и локальный набор `public/demo-weather.json`.
+
+Checked with GitHub Actions CI.
