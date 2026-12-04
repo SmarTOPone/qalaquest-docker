@@ -1,0 +1,38 @@
+export const quests = [
+  {
+    id: 'almaty-shadows',
+    cityId: 'almaty',
+    city: 'Алматы',
+    title: 'Охота за тенями',
+    minutes: 45,
+    tone: 'moss',
+    description: 'Найди три необычные тени и собери из снимков мини-историю.',
+  },
+  {
+    id: 'astana-sounds',
+    cityId: 'astana',
+    city: 'Астана',
+    title: 'Звуковая открытка',
+    minutes: 30,
+    tone: 'sky',
+    description: 'Запиши три звука города и придумай название для своего аудиомаршрута.',
+  },
+  {
+    id: 'shymkent-colors',
+    cityId: 'shymkent',
+    city: 'Шымкент',
+    title: 'Палитра района',
+    minutes: 60,
+    tone: 'sand',
+    description: 'Заметь пять цветов в своём районе и собери из них палитру прогулки.',
+  },
+  {
+    id: 'almaty-patterns',
+    cityId: 'almaty',
+    city: 'Алматы',
+    title: 'Ритм орнаментов',
+    minutes: 50,
+    tone: 'moss',
+    description: 'Сделай три фотографии повторяющихся узоров на фасадах и собери из них коллаж.',
+  },
+]
